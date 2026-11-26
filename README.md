@@ -1,230 +1,116 @@
-# Privacy Policy for Simple Calendar
-
-Last updated: August 12, 2026
-
-Simple Calendar is provided by Core-B.
-
-This Privacy Policy explains how information is stored, collected, used, shared, retained, and protected when you use Simple Calendar.
-
-## 1. Information stored locally by Simple Calendar
-
-Simple Calendar does not require an account and does not allow users to create or sign in to an account.
-
-The following information may be stored locally on your device:
-
-* selected calendars;
-* watch-face layout and zoom preferences;
-* theme and display preferences;
-* text-size preferences;
-* other app and watch-face configuration settings;
-* approximate location coordinates when the Automatic theme option is enabled.
-
-This locally stored information is used only to provide and configure Simple Calendar's functionality.
-
-Core-B does not receive or store these settings on its own servers.
-
-You can remove locally stored information by clearing Simple Calendar's app data in Android settings or by uninstalling the app.
-
-## 2. Calendar access and calendar information
-
-Simple Calendar may request permission to access calendars on your Android device.
-
-When permission is granted, Simple Calendar may read information from calendars selected by the user, including information such as:
-
-* calendar names and colors;
-* event titles;
-* event start and end times;
-* all-day event status;
-* event locations where provided;
-* other information required to display calendar events.
-
-Calendar information is used to display your schedule in the phone app and on the Simple Calendar watch face.
-
-Core-B does not receive, upload, or store your calendar information on its own servers.
-
-## 3. Phone and Wear OS watch synchronization
-
-Simple Calendar can synchronize calendar information and app settings between your Android phone and a paired Wear OS watch.
-
-This synchronization uses the Wear OS Data Layer provided by Google Play services.
-
-Depending on the connection between the phone and watch, data may be transferred directly between the devices or may be routed through Google-operated infrastructure.
-
-Core-B does not operate a server that receives or stores your synchronized calendar information.
-
-## 4. Approximate location and Automatic theme
-
-Simple Calendar includes an optional Automatic theme that switches between Light and Dark based on local sunrise and sunset.
-
-When Automatic is selected, Simple Calendar may request Android's approximate location permission.
-
-The location is used only to determine local sunrise and sunset times.
-
-Simple Calendar does not require precise location for this feature.
-
-Approximate location information used by Simple Calendar is not sent to or stored by Core-B.
-
-If the user switches from Automatic to a manually selected Light or Dark theme, location information stored by Simple Calendar for this feature may be removed.
-
-## 5. Advertising
-
-Simple Calendar uses the Google Mobile Ads SDK, commonly known as Google AdMob, to display advertisements.
-
-When advertisements are loaded or displayed, Google and its advertising partners may automatically collect and share information such as:
-
-### Approximate location
-
-The device's IP address may be processed and used to estimate the general or approximate location of the device.
-
-This advertising-related approximate location is separate from the Android approximate location permission used by Simple Calendar for sunrise and sunset calculations.
-
-### App interactions
-
-Information about interactions with the app and advertisements may be processed, including:
-
-* app launches;
-* taps;
-* advertisement interactions;
-* video views.
-
-### Diagnostic information
-
-Information relating to the performance of the app or advertising SDK may be processed, including:
-
-* app launch time;
-* hang rate;
-* energy usage;
-* other diagnostic or performance information.
-
-### Device or other identifiers
-
-Google may process identifiers such as:
-
-* the Android advertising identifier;
-* the app set identifier;
-* other device or account-related identifiers where applicable.
-
-## 6. Purposes of advertising-related data processing
-
-Google and its advertising partners may collect and share advertising-related information for purposes including:
-
-* displaying, selecting, delivering, and measuring advertisements;
-* advertising or marketing;
-* analytics and measurement;
-* detecting and preventing invalid traffic, abuse, or fraud;
-* maintaining security;
-* complying with applicable laws and regulatory requirements.
-
-Advertising may be personalized or non-personalized depending on the user's consent choices, device settings, location, and applicable law.
-
-Core-B does not use calendar events, calendar titles, event locations, selected calendars, or sunrise/sunset location information to personalize advertisements.
-
-## 7. Consent and privacy choices
-
-Where required by applicable law, Simple Calendar uses Google's consent platform to request advertising and privacy choices before requesting advertisements.
-
-Users may be able to change or withdraw applicable consent choices through the privacy options provided within the app.
-
-Google processes advertising-related information according to its own terms and privacy policies:
-
-* [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
-* [Google Privacy Policy](https://policies.google.com/privacy)
-* [Google advertising controls](https://myadcenter.google.com/)
-
-## 8. Data sharing
-
-Core-B does not operate a server or database that receives users' calendar information, selected calendars, or locally stored Simple Calendar settings.
-
-Calendar information and settings may be synchronized with the user's paired Wear OS device through Google Play services as described above.
-
-Advertising-related information may be collected and shared with Google and Google's advertising partners.
-
-Core-B does not directly sell users' calendar information or locally stored app information.
-
-## 9. Data security
-
-Calendar information and Simple Calendar preferences are primarily processed locally on the user's devices.
-
-Synchronization between the Android phone and Wear OS watch is handled by Google Play services.
-
-Advertising-related information collected by the Google Mobile Ads SDK is encrypted during transmission.
-
-No method of electronic storage or transmission can be guaranteed to be completely secure.
-
-## 10. Data retention and deletion
-
-### Information stored locally
-
-Locally stored Simple Calendar settings and information remain on the device until one of the following occurs:
-
-* the user changes or resets the information;
-* the user clears the app's storage or data;
-* the user uninstalls Simple Calendar.
-
-Core-B cannot remotely access or delete this locally stored information because it is not stored on Core-B's servers.
-
-### Calendar information
-
-Calendar information is obtained from calendars available through Android and remains controlled by the calendar provider and the user.
-
-Removing a calendar, changing calendar permissions, clearing Simple Calendar's data, or uninstalling the app prevents Simple Calendar from continuing to access locally cached or newly retrieved calendar information as applicable.
-
-### Advertising-related information
-
-Advertising-related information is retained and deleted according to Google's applicable retention policies, privacy policies, consent choices, and legal obligations.
-
-Core-B does not directly control Google's retention periods.
-
-Users may be able to manage advertising personalization and reset or delete their Android advertising identifier through their Google account or Android device settings.
-
-## 11. Accounts and financial information
-
-Simple Calendar does not provide user accounts or login functionality.
-
-Simple Calendar does not collect:
-
-* names;
-* email addresses;
-* postal addresses;
-* telephone numbers;
-* passwords;
-* payment-card details;
-* banking information;
-* transaction histories.
-
-## 12. Children's privacy
-
-Simple Calendar is not specifically designed or marketed for children.
-
-Core-B does not knowingly collect personal information directly from children.
-
-If you believe that a child has provided personal information in connection with Simple Calendar, contact Core-B using the address below.
-
-## 13. Third-party services and websites
-
-Simple Calendar relies on certain Google services, including Google Play services, Wear OS Data Layer functionality, and Google Mobile Ads.
-
-Advertisements or links displayed through Simple Calendar may open third-party websites, apps, or services.
-
-Core-B does not control the content, security, or privacy practices of third parties. Users should review the privacy policies of those third parties before providing information to them.
-
-## 14. Changes to this Privacy Policy
-
-This Privacy Policy may be updated when:
-
-* Simple Calendar's functionality changes;
-* advertising or third-party services change;
-* legal or regulatory requirements change;
-* data-processing practices change.
-
-The latest version will remain available on this page. The "Last updated" date at the top indicates when the policy was most recently changed.
-
-## 15. Contact
-
-Simple Calendar is provided by:
-
-Core-B
-
-For questions, privacy inquiries, or concerns regarding this Privacy Policy, contact:
-
-[djcoreb@hotmail.com](mailto:djcoreb@hotmail.com)
+Privacy Policy for Simple Calendar
+Revision date: 26 November 2026
+Privacy at a glance
+Simple Calendar reads calendar information from your Android device to show your schedule on your phone and compatible Wear OS watch. No separate Core-B account is required.
+Calendar event contents are not uploaded to a Core-B calendar server or used to personalize advertising. The phone and watch synchronize through Google Play services' Wear OS Data Layer; Google documents that its cloud transport is end-to-end encrypted.
+Privacy Mode limits what is shown on the watch face. It does not stop calendar access, erase the event data or guarantee confidentiality.
+The phone companion uses Google Play Billing and RevenueCat for purchases, Google Mobile Ads and its consent platform for advertising, and Talsec freeRASP for application security. Those providers process information as described below.
+You can manage calendar and location permissions in Android settings, advertising choices through the applicable privacy controls, and subscriptions through Google Play. For privacy requests, email djcoreb@hotmail.com.
+1. Who we are and what this policy covers
+Simple Calendar is provided by Timo Korbee, trading as Core-B, established in the Netherlands ("Core-B", "we", "us"). Core-B is the controller for personal data for which it determines the purposes and means of processing. Contact us at djcoreb@hotmail.com for privacy, security and data protection matters.
+This policy covers the Android phone companion and Wear OS companion (package com.coreb.watchfaces.simplecalendar), and the standalone Simple Calendar Watch Face (package com.coreb.watchfaces.simplecalendar.face), including their calendar, appearance, purchase and support features. Features and processing vary by version, device, settings and region. The standalone Watch Face Format package does not contain executable application code; it renders information supplied by Wear OS and complication providers. Advertising, purchase management and freeRASP are implemented in the phone companion, not the standalone watch face or Wear companion.
+Third parties may act as processors on our behalf or as controllers for their own purposes. The sections below explain their roles and provide further information.
+2. Calendar access and sources
+The Android phone companion requests read-only calendar permission. It obtains calendar information from the Android Calendar Provider, which may contain local calendars or calendars made available by Google, Microsoft, an employer or other calendar services. We do not ask for your calendar-provider password or independently connect to your provider's account. We do not write, edit or delete your original appointments through this permission.
+The application reads visible calendar identifiers, display names and colors, and may examine the primary-calendar indicator. The phone preview queries events from visible calendars in a window normally extending from 24 hours before the current time to three days after it. This includes recurring event instances, event and calendar identifiers, titles, locations, start and end times, all-day status and display colors. The application does not request event descriptions, attendee lists or attachments in its calendar query. Titles and locations themselves can contain personal or confidential information.
+The phone reads visible calendars before applying the calendar selections in its interface; these selections determine which events are shown and synchronized, rather than restricting the operating-system permission itself. Newly visible calendars may be included by default unless disabled. Review calendar selections, particularly when adding workplace or shared calendars. The background synchronization queries the selected calendars, subject to access and entitlement checks. Calendar names and selection information support the phone's calendar controls; event identifiers and associated display information are included in synchronized appointment data.
+Calendar data is used to produce the phone preview, show appointments and timelines, support tap interaction and keep the watch up to date. Calendar-related processing is not limited to the time the app is open. Scheduled background work, calendar changes, device reconnection, phone restart, app updates and clock or time-zone changes may initiate synchronization. The precise timing depends on Android, Wear OS, connectivity and application settings.
+We do not operate a remote calendar database and do not intentionally transmit event contents to advertising, purchase-management or security SDKs. We do not sell calendar contents, use them to build advertising profiles or use them to train AI models. If you choose to send a screenshot, log or support message containing calendar information, we may receive that information as described in Section 11.
+3. Calendar information about other people and sensitive events
+Calendar entries can identify other people or reveal information about health, religion, political opinions, trade union membership, sexuality or other sensitive matters. Simple Calendar does not intentionally infer these characteristics or request them as separate categories. It processes event fields for the requested display and synchronization functionality.
+Information about other individuals originates from the calendars available on your phone, not an independent Core-B contact or profiling database. The categories, purposes, recipients and retention criteria are described in Sections 2–5 and 13. If you are an affected individual, you may contact us to exercise applicable rights. We do not have remote access to retrieve or alter events stored only on another person's devices. The original calendar provider or account holder may be able to help with correction or removal at source.
+Use only calendars you are authorized to access and synchronize. Consider confidentiality, workplace policies and the privacy of other individuals before enabling a calendar. This does not transfer Core-B's legal obligations to users. Where special-category data processing falls within Core-B's responsibilities and requires a condition under Article 9 GDPR, an applicable condition is required in addition to an Article 6 legal basis. An Android permission by itself is not a substitute for legally required explicit consent. Where explicit consent is required, it must be obtained before that processing and can be withdrawn.
+4. Phone-to-watch communication and local storage
+The phone and Wear OS companion use Google Play services' Wear OS Data Layer to exchange calendar display data, appearance settings, language, setup and connection information, revision or synchronization information, and other information necessary for communication. The phone sends a settings-and-events payload; verified entitlement information is used to decide whether real calendar events may be included. The watch sends setup/status and rendered-palette information back to the phone. The watch companion stores the latest received event payload locally and provides calendar display information to Wear OS, including through complication data sources used by the watch face.
+Google may transmit this information over Bluetooth or via its cloud infrastructure. Google's documentation states that cloud Data Layer transfers are end-to-end encrypted. The Data Layer can retain synchronized data items until they are replaced or removed, so it is not equivalent to a one-time direct message. Core-B does not run a server that receives these calendar payloads. See Wear OS Data Layer and Google's Privacy Policy.
+The latest synchronized information can remain on a disconnected watch. A newer synchronization may replace it when the devices can communicate. In releases where calendar permission has been withdrawn, existing watch data may remain until an empty or replacement state is received or the watch data is cleared. We cannot remotely guarantee immediate removal from an offline device. If you need immediate removal, clear the relevant watch companion's data or uninstall it using the watch's settings, and review the watch-face configuration. Uninstalling or clearing the phone app alone does not necessarily clear the watch.
+The phone stores configuration in local application storage, including calendar selection identifiers, layout, time range, clock format, text size, appearance and color palettes, locks, shuffle intervals, dark-mode and Privacy Mode preferences, setup status, synchronization revisions and hashes, and cached entitlement information. The watch stores the synchronized event payload and relevant settings and complication state. These records are used for functionality, not a Core-B cloud profile.
+Android, Wear OS and device manufacturers may support backups and device migration. In particular, phone versions without explicit backup exclusions may allow application preferences, including calendar selection identifiers and saved approximate location, to be included in system backups. The Wear companion declares backup disabled; platform-specific device-to-device behavior may differ. Clearing local storage does not automatically remove independent backups. Use the relevant device/provider backup settings to review or remove copies.
+5. Privacy Mode and complications
+Privacy Mode reduces visible appointment information, including titles and current/upcoming appointment text. Time blocks and other schedule information may still be visible, and certain details may be displayed following deliberate interaction. The transport may retain full event titles and locations even when Privacy Mode is enabled. Privacy Mode is not a permission revocation, an encryption mechanism, a device lock, a data deletion feature or a guarantee that others cannot see your schedule.
+The watch face can display information through user-selected Wear OS complications, including weather, battery status, dates, activity or health-related measurements, depending on the provider. The standalone watch-face package renders information supplied by Wear OS; it does not itself request direct access to health records or fitness databases. Complication providers may process data independently according to their own policies. We do not use health or fitness complication contents for advertising, commercial profiling or purchase eligibility. Remove a complication through the watch-face customization controls if you do not want its information displayed. The application is not a medical device or emergency monitoring service.
+A visible watch face or phone preview may expose information to people nearby. Review privacy, screen-lock and display settings before using confidential calendars in public or at work.
+6. Approximate location and time-based appearance
+The phone companion can request Android's approximate location permission for sunrise and sunset calculations used by automatic appearance settings, such as dark mode at night. It can use a recent last-known location or request an approximate location when needed. Coordinates are rounded to two decimal places and may be retained in local preferences to calculate future transitions without repeatedly requesting location. A fallback or previously saved location may be used when location access is unavailable. Derived sunrise and sunset times can be transmitted to the watch as appearance settings. The application's calendar and solar appearance implementation does not require precise location, track a movement history or send the solar coordinates to a Core-B server or advertising SDK.
+You can deny or revoke location access in Android settings. Previously stored coordinates may continue to support the selected appearance feature; disable location-based appearance or clear application storage to remove them. Manual appearance settings remain available. Calendar event locations are separate from device-location permission. Advertising and other network services can estimate general location from IP addresses independently of this optional feature.
+7. Purchases, subscriptions, restoration and support purchases
+Google Play Billing handles recurring subscriptions, one-time Lifetime purchases and eligible support purchases, such as Buy Me a Coffee. Google processes payments and may collect Google account, payment, billing, tax and transaction information under its own policies. Core-B does not directly receive your full payment card details, bank credentials or Google account password through Simple Calendar.
+The phone uses RevenueCat, Inc. to administer purchases and entitlements. RevenueCat is initialized without requiring a Core-B account and generates a pseudonymous App User ID. It may process this identifier even before a purchase is made, as well as app/product identifiers, purchase tokens, transaction and purchase history, entitlement, subscription, renewal, cancellation, refund, trial and expiration information, store/country/currency information, and technical or network information needed for its service. These identifiers are not necessarily anonymous in the legal sense. Core-B can access purchase-related records in RevenueCat and Google Play administration tools. We do not provide calendar event contents or health complication information to RevenueCat.
+The application uses verified purchase information to determine access to calendar synchronization. Local entitlement records support temporary offline operation and restoration. In the audited 3.0.0 implementation, verified subscription access can be limited by a 72-hour age check and applicable expiry, while a verified lifetime entitlement can be handled differently. Purchase validation may be automated; if you believe access has been incorrectly restricted, contact us for review. Subscription cancellation, refunds and restoration are subject to Google Play and applicable consumer rights. For subscriptions, use Google Play subscription management.
+Users who previously paid for the standalone watch face may request manual verification by entering their Google Play GPA order number. The application opens the user's email app with the order number and a subject, or allows the request to be copied to the clipboard if email is unavailable. The message is not sent automatically by Simple Calendar. If you send it, Core-B receives your sender email address, order number and any other information you include. We compare the order number with available paid-order records, administer eligible entitlements and reply. Do not send your Google password or payment card information. Clipboard information may be accessible according to Android's clipboard controls.
+RevenueCat's privacy policy and data processing addendum provide additional information. Google: privacy policy, payments privacy notice.
+8. Advertising and consent choices
+The phone companion uses Google Mobile Ads (AdMob) and Google's User Messaging Platform (UMP). Advertising supports the application. The SDKs and their partners may process IP addresses and approximate location derived from them, advertising or app-set identifiers, device/app and operating-system information, app launches, ad impressions and interactions, diagnostic/performance data, privacy choices and fraud-prevention signals. They may use this information for ad delivery, contextual or personalized advertising, measurement, reporting, security and prevention of invalid traffic. Processing depends on SDK version, region, configuration and applicable privacy choices.
+The application requests UMP consent information and uses the SDK's canRequestAds result to control ad requests. Where required, UMP displays a privacy message and a Privacy Choices option is provided in the settings footer when UMP indicates that this is required. Use that option to review or withdraw applicable consent. If it is not available or does not work, contact us. Consent withdrawal does not affect past lawful processing. Non-personalized or limited advertising can still involve lawful processing for delivery, measurement and fraud prevention. Consent is required for activities for which the law requires it, including non-essential device storage/access where applicable. An operating-system permission does not replace consent for advertising.
+The available consent message identifies participating advertising providers and purposes according to the configured region and advertising settings. Advertising providers can act as independent controllers for their own processing. Core-B does not send calendar contents, selected calendar names, appointment locations, health complication data or the solar calculation coordinates as ad-targeting information. We do not sell those categories. Advertising disclosures may nevertheless qualify as sale, sharing or targeted advertising under some privacy laws. Where applicable, use the privacy controls or contact us to exercise opt-out rights.
+See Google's Privacy Policy, how Google uses information from partner apps, advertising technologies and My Ad Center. Managing Google advertising preferences or resetting the device advertising ID does not necessarily stop every type of advertising-related processing.
+9. Application security and Talsec freeRASP
+The phone companion includes Talsec freeRASP (Lynx SFT s.r.o., Czech Republic) for application integrity and runtime threat detection. The SDK checks signals related to the app's integrity, the installation and device environment, such as tampering, runtime hooking, debugging, rooting or other potential security threats. Security detection does not necessarily mean wrongdoing by the user.
+Talsec's documentation describes processing of IP addresses, pseudonymous app-instance and device identifiers, device model and technical/security diagnostics, and identifiers of potentially harmful installed applications (such as package names or APK hashes) where relevant to threat detection. Security telemetry may be sent to Talsec's infrastructure for threat analysis, reporting, and the purposes specified in its applicable terms. Security reports may be made available to Core-B, including through the configured reporting service. Core-B does not intentionally provide calendar data or payment credentials to freeRASP.
+In production configurations, detection of application integrity failures, runtime hooks or an attached debugger can trigger automatic termination and an attempt to clear the phone companion's own application data. This can remove local settings, cached information and setup state; it is not intended to delete the original calendar provider's events or cancel Google Play purchases. Separately retained watch data and external records may remain. An unofficial installation source alone is logged rather than blocked by the application's callback in the audited source. False positives are possible. Contact us if a security decision appears incorrect or you need help restoring access. This does not limit your statutory rights.
+For information about the processor, data categories, safeguards and retention, see Talsec's Data Processing Agreement and freeRASP documentation. Core-B uses security processing to protect the application and prevent abuse, subject to applicable law.
+10. Technical information, platform services and promotion
+Android, Wear OS, Google Play, SDK providers and the application may process device characteristics, app and OS versions, language, time zone, connectivity, setup status, errors, performance and security information. Application diagnostic logs can include synchronization status, event counts and errors. We may receive platform crash or performance information through developer tools. We do not use calendar contents as a general analytics dataset. If you provide logs to support, redact unrelated private information where possible.
+The Support section promotes other Core-B applications. Some icons are fetched from Google's publicly hosted Play image service, which can receive ordinary network-request information (such as IP address and request metadata). Other promotional assets are bundled locally. Opening a listing or other external link invokes the relevant external application or website, which processes data according to its own policies. The GitHub-hosted privacy policy can also generate ordinary website request logs; see GitHub's privacy statement.
+11. Support and communications
+When you contact us, we may receive your email address, name, message, purchase identifiers, device information, screenshots, recordings or diagnostics that you choose to provide. We use these to respond, investigate problems, administer purchase requests, handle privacy rights, maintain necessary business records and resolve disputes. Do not send unnecessary sensitive data, passwords, full payment details or confidential third-party information. If you send calendar details voluntarily, we use them only as needed for the request and applicable legal obligations. Email is handled through relevant email providers, including Microsoft (privacy statement).
+12. Purposes, legal bases and necessity
+Where the GDPR or similar legislation applies, Core-B relies on the following bases for processing within its responsibility:
+Purpose
+Legal basis under the GDPR
+Requested calendar display, synchronization, customization and setup
+Article 6(1)(b), where objectively necessary to provide the requested service; any additional Article 9 condition must be met where applicable
+Optional location-based appearance
+Article 6(1)(a) where consent is the basis; otherwise Article 6(1)(b) only to the extent necessary for the requested feature
+Purchases, entitlements, restoration and paid-order verification
+Article 6(1)(b) to administer the requested transaction or service
+Application security, fraud prevention, diagnostics and operational support
+Article 6(1)(f), where necessary and balanced against individuals' rights; legitimate interests are protecting the app, maintaining reliability and preventing abuse
+Advertising and non-essential device access/storage
+Article 6(1)(a) where consent is required; lawful contextual delivery, security and fraud prevention only where supported by an appropriate basis and applicable device-access rules
+Support communications and disputes
+Article 6(1)(b) for contractual support; Article 6(1)(f) for other necessary support, complaint handling and legal claims
+Accounting, tax, lawful regulatory requests and privacy obligations
+Article 6(1)(c), compliance with applicable legal obligations
+Legitimate interests do not override consent requirements or special-category restrictions. Where we rely on consent, it can be withdrawn at any time without invalidating earlier lawful processing. Calendar and location permissions, feature settings, UMP privacy choices and the contact address above provide relevant controls, depending on the processing. You are not required to grant optional calendar or location permissions by law; declining can prevent the corresponding functionality. Purchase verification information is needed to administer paid access. You do not have to send support information unless it is needed to handle a request you make.
+Core-B does not use calendar contents to make automated legal or similarly significant decisions about individuals. Automated entitlement and security checks can affect application access as described above. If applicable law provides rights in connection with automated decisions, you may request human review, express your views and contest the decision through our contact address. Ad providers may use profiling for advertising subject to their own obligations and your choices.
+13. Retention and deletion
+The following criteria apply to data within Core-B's responsibility; independent controllers may retain records under their own policies.
+Information
+Retention criteria
+Phone calendar query results
+Used to generate the current preview and synchronization; the query window is normally one day back and three days ahead, not a guarantee of deletion at that interval.
+Synchronized watch event payload and Data Layer state
+Latest state remains until superseded, cleared or removed; it may persist on an offline device. See Section 4.
+Local settings and solar coordinates
+Until changed, overwritten or cleared; backup copies may persist under system/provider retention.
+Purchase and entitlement records
+As necessary to administer active and restorable purchases, investigate disputes, comply with legal duties and prevent fraud; local cache refreshed when verified information is available.
+Manual GPA requests and support
+While needed to resolve the request, administer an entitlement or address a reasonably foreseeable dispute; longer only if required for a legal obligation or legal claim.
+Accounting records
+Applicable statutory retention; certain Dutch accounting records generally require seven years. This does not apply to unrelated appointment data.
+Advertising and consent records
+According to applicable purposes, consent requirements and provider-specific retention policies.
+Security telemetry
+According to applicable Talsec service arrangements, security needs and required retention; see its DPA for its published periods.
+You may clear application storage separately on your phone and watch using system settings. This removes the relevant local application data but not necessarily original calendar events, independent backups, external service records or data retained by a different device. Revoke calendar permission and disable synchronization where appropriate. To remove original calendar events, use the calendar provider's controls.
+For records held by Core-B or its processors, email djcoreb@hotmail.com with the app name and requested action. We may request the relevant RevenueCat App User ID, Google Play order number or other proportionate verification information to locate the record and prevent unauthorized access. If you cannot find the identifier, contact us for assistance. We will delete or restrict data where legally required and instruct processors as applicable. We may retain data necessary to comply with legal obligations or protect legal claims. Deleting a RevenueCat customer does not cancel a Google Play subscription, and a later app launch, purchase restoration or active subscription can cause customer records to be recreated. Manage cancellation separately through Google Play. Deletion may affect restoration or verification of paid access; statutory rights remain unaffected.
+14. Recipients and international transfers
+Relevant recipients include the user's own devices; Google (Android, Wear OS, Play services, Play Billing, AdMob, UMP and hosted listing imagery); RevenueCat (purchase management); Lynx SFT/Talsec (security); email and hosting providers (communications and the policy site); calendar and complication providers selected by users; and advisers or authorities where necessary and lawful. Where a provider is a processor, we are responsible for appropriate contractual arrangements and instructions. Where it acts as an independent controller, its own privacy policy applies to that processing. We may disclose necessary business records in a lawful business transfer with applicable safeguards and notice, not unrestricted access to local calendars.
+Core-B is based in the EEA. Providers, including Google, RevenueCat, Microsoft and their relevant subprocessors, may process data in the United States or other countries outside the EEA. Transfers within Core-B's responsibility must be covered by a valid transfer mechanism, such as an applicable adequacy decision, applicable EU–US Data Privacy Framework certification, or European Commission Standard Contractual Clauses with supplementary safeguards where necessary. Talsec's published DPA identifies its Czech entity and SCC arrangements for covered international transfers. RevenueCat's DPA and Google/Microsoft contractual terms provide information on their applicable safeguards. You can request information or a copy of relevant safeguards (subject to lawful redactions) by contacting us. For UK or Swiss transfers, corresponding local mechanisms apply where required.
+15. Security and incidents
+We use measures appropriate to the nature of the processing, including local processing, Android application isolation, permission controls, encrypted platform communication, restricted administration and security checks. No system can guarantee absolute security. Keep devices updated and secured, and avoid sharing confidential information unnecessarily. If a personal data breach occurs within our responsibility, we will assess, contain and document it and notify authorities and affected individuals where required by law. Report concerns to djcoreb@hotmail.com. Nothing here limits mandatory security obligations or legal remedies.
+16. Your privacy rights and how to exercise them
+Depending on applicable law and circumstances, you may request access to your personal data, correction, erasure, restriction, portability or information about processing. You may object to legitimate-interest processing on applicable grounds, object to direct marketing, withdraw consent, and exercise rights related to automated decisions. You may lodge a complaint without first contacting us.
+Email djcoreb@hotmail.com. State the app and the request; supply only information reasonably necessary to identify the relevant records. We may request proportionate proof of identity where needed. We cannot remotely read or alter calendar information stored solely on your devices. We will respond within applicable legal deadlines; under GDPR this is normally one month, with a permitted extension of up to two additional months where necessary and notice within the first month. Requests are normally free unless lawful exceptions apply. If we cannot act on a request, we will explain the applicable reasons and remedies as required.
+EEA: Autoriteit Persoonsgegevens in the Netherlands, or another competent supervisory authority. UK: Information Commissioner's Office. Switzerland: Federal Data Protection and Information Commissioner.
+Where US state privacy laws apply, rights may include access, correction, deletion, portability, opting out of qualifying sale/sharing or targeted advertising, limiting certain sensitive-data uses, appealing a decision, and non-discrimination. Use applicable advertising controls and contact us for requests or appeals. Other jurisdictions may provide additional rights. Nothing in this policy restricts mandatory rights.
+17. Children, external services and organizational calendars
+Simple Calendar is a general-purpose utility, not specifically designed or marketed for children. Where local law requires parental consent or limits advertising or data processing involving children, the relevant requirements apply. Parents or guardians may contact us if they believe children's data has been improperly processed. Calendar events may contain information about children; the same calendar safeguards and limitations described above apply.
+Employer-managed devices and work calendars may be subject to security restrictions, confidentiality policies and regulated-data requirements. Review your organization's rules before enabling access. The application does not override enterprise security restrictions or guarantee suitability for confidential environments. External calendar providers, complication providers, linked websites and stores operate their own services and privacy policies. Core-B remains responsible for its own processing.
+18. Changes and contact
+We may update this policy when features, SDKs, legal requirements or processing change. Material changes will be communicated where required; an updated notice does not replace any necessary new consent. Continued use does not automatically constitute consent to a processing activity that requires specific consent. The Google Play Data Safety declarations summarize the relevant package's practices; this notice provides additional detail about local processing and third-party services.
+Core-B — Timo Korbee, the Netherlands
+Privacy contact: djcoreb@hotmail.com
+Nothing in this Privacy Policy waives statutory privacy, consumer or other mandatory rights.
